@@ -1,0 +1,5 @@
+Bookmark name: SNIPER BOT
+Bookmark URL:
+javascript:(()=>{const s=document.createElement('script');s.src='https://coco-3om9.onrender.com/widget.js';document.documentElement.appendChild(s)})();
+
+Open the trading page, then tap the bookmark. The widget loads its CSS and logo from the same Render origin as widget.js.
